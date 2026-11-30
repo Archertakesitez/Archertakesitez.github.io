@@ -26,7 +26,12 @@ author:  # change following line to your infomation.
   skill_icon2:
     - name: fa-linux
     - name: icon-apache
-  desc: Hi there — this is Erchi Zhang, and you can call me Archer. I am a recent graduate with an M.S. in Data Science from New York University and a B.S. in Computer Science from Brandeis University. I have a strong foundation in programming languages like Python, Java, R, SQL, HTML/CSS, and JavaScript, and I have experience working with data structures as well as algorithms during coursework, academic projects, research papers, and internships. I am also an enthusiast in Machine Learning and Deep Learning. I am actively seeking 2025 new grad opportunities in data science, software development engineering, machine learning, data engineering, or any relevant field.
+  desc: >-
+    Hi there! I'm Erchi Zhang, and you can call me Archer.
+
+    I am a Software Development Engineer at Amazon Web Services (AWS), working on Kinesis Video Streams. My experience spans backend development, distributed systems, real-time communication, and cloud infrastructure, with a focus on building and maintaining production-scale services.
+
+    I hold an M.S. in Data Science from New York University and a B.S. in Computer Science from Brandeis University. I also have experience in full-stack development, machine learning, and database systems.
 # Describe yourself.
 
 # comment
