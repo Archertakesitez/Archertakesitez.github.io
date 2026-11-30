@@ -1,10 +1,32 @@
 # careers section data
 # if you don't have language feature(language.yml is empty), ignore "i18n" items
 - name:
+    detail: Amazon Web Services (AWS)
+    i18n: company_a
+  desc:
+    detail:
+    - Designed and built an end-to-end synthetic monitoring canary for the Kinesis Video Streams (KVS) TURN service, simulating real-world client traffic by establishing peer-to-peer connections via TURN relays to continuously monitor service availability, connection establishment latency, and inbound media latency over UDP and TLS
+    - Designed and implemented automated Redis credential rotation for the KVS TURN service, replacing hardcoded credentials with dynamically generated passwords encrypted using AWS KMS and stored in DynamoDB as part of the TURN instance registration workflow
+    - Migrated multiple KVS WebRTC service pipelines from manual deployments to fully automated continuous deployment by improving pipeline reliability through fixing flaky integration tests, enabling automated rollbacks, and addressing infrastructure-related deployment blockers such as EC2 instance capacity shortages
+    - Contributed to the development of multi-viewer streaming support for KVS WebRTC, enabling one-to-many real-time media delivery through server-side media fan-out to support multiple concurrent viewers while reducing bandwidth and compute requirements on client devices
+    - Launched KVS WebRTC services in the AWS Tel Aviv (TLV) region by provisioning regional infrastructure through AWS CloudFormation, configuring service quotas, managing deployment pipelines through general availability, and integrating regional monitoring dashboards
+    i18n: company_a_desc
+  date:
+    detail: Jul. 2025 – Present
+    i18n: company_a_date
+  place:
+    detail: Sunnyvale, CA
+  job:
+    detail: Software Development Engineer
+    i18n: company_a_job
+  icon: fa-plus-square
+  present: true
+
+- name:
     detail: Kineviz Inc.
     i18n: company_a
   desc:
-    detail:  
+    detail:
     - Incorporated LLMs (Large Language Models) into a chat GUI via Python and JavaScript
     - Developed a Cypher query parser with ANTLR in Python, incorporating Named Entity Recognition (NER) and vector search to validate and enhance Cypher queries, enabling advanced search capabilities in Neo4j graph databases
     - Debugged and improved Kineviz's graph visualization tool (GraphXR) using Azure virtual machines
@@ -19,7 +41,6 @@
     detail: Data Analytics Intern
     i18n: company_a_job
   icon: fa-plus-square
-  present: true
 
 - name:
     detail: Liangyouyinli Technology Co., Ltd
@@ -57,7 +78,7 @@
     detail: Software Development Engineer Intern
     i18n: company_b_job
   icon: fa-plus-square
-  present: true
+
 
 - name:
     detail: State Key Laboratory of Software Development Environment, Beihang University
