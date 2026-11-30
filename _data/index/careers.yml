@@ -5,11 +5,9 @@
     i18n: company_a
   desc:
     detail:
-    - Designed and built an end-to-end synthetic monitoring canary for the Kinesis Video Streams (KVS) TURN service, simulating real-world client traffic by establishing peer-to-peer connections via TURN relays to continuously monitor service availability, connection establishment latency, and inbound media latency over UDP and TLS
-    - Designed and implemented automated Redis credential rotation for the KVS TURN service, replacing hardcoded credentials with dynamically generated passwords encrypted using AWS KMS and stored in DynamoDB as part of the TURN instance registration workflow
-    - Migrated multiple KVS WebRTC service pipelines from manual deployments to fully automated continuous deployment by improving pipeline reliability through fixing flaky integration tests, enabling automated rollbacks, and addressing infrastructure-related deployment blockers such as EC2 instance capacity shortages
-    - Contributed to the development of multi-viewer streaming support for KVS WebRTC, enabling one-to-many real-time media delivery through server-side media fan-out to support multiple concurrent viewers while reducing bandwidth and compute requirements on client devices
-    - Launched KVS WebRTC services in the AWS Tel Aviv (TLV) region by provisioning regional infrastructure through AWS CloudFormation, configuring service quotas, managing deployment pipelines through general availability, and integrating regional monitoring dashboards
+    - Developed backend infrastructure and reliability tooling for AWS Kinesis Video Streams (KVS) WebRTC services
+    - Built automated monitoring for TURN services and implemented secure Redis credential rotation using AWS KMS and DynamoDB
+    - Improved CI/CD pipelines and supported regional infrastructure deployments using AWS CloudFormation
     i18n: company_a_desc
   date:
     detail: Jul. 2025 – Present
